@@ -1,0 +1,46 @@
+.nav{
+    padding-top: 1%;
+    padding-left: 6%;
+}.row{
+    display: flex;
+    width: 100%;
+}
+.col1{
+    width: 20%;
+    
+}
+.col2{
+    width: 30%;
+     padding-top: 2%;
+}
+.col3{
+    width: 10%;
+     padding-top: 2%;
+     padding-left: 5%;
+}
+.col4{
+    width: 10%;
+     padding-top: 2%;
+     padding-left:3%;
+}
+.col5{
+    width: 10%;
+     padding-top: 2%;
+}
+.col6{
+ width: 20%;
+  padding-top: 2%;
+}
+.h{
+    font-size: 20px;
+}
+li{
+    display: inline;
+    padding-left:9%;
+    font-size: 20px;
+    font-weight: bold;
+    color: rgb(205, 52, 52);
+}
+.b1{
+    text-decoration: none;
+}

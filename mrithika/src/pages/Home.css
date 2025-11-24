@@ -1,0 +1,156 @@
+.homeparent{
+    width: 99vw !important;
+    overflow: hidden !important;
+}
+.one{
+    padding-left: 6%;
+    padding-top: 2%;
+}
+.i1{
+    background-color: rgb(198, 225, 252);
+    
+}
+.two{
+    padding-bottom:3%;
+}
+.row1{
+    display: flex;
+    margin-top: -310px;
+  
+}
+.col7{
+    margin-left: 160px;
+}
+.col8{
+    margin-left: 100px;
+}
+.col9{
+    margin-left: 80px;
+}
+.col10{
+    margin-left: 110px;
+}
+.h1{
+    margin-top: -140px;
+      margin-left: 210px;
+      color: aliceblue;
+      font-size: 30px;
+}
+.h2{
+     margin-top: -80px;
+      margin-left: 550px;
+      color: aliceblue;
+      font-size: 30px;
+   
+}
+.h3{
+   margin-top: -80px;
+      margin-left: 870px;
+      color: aliceblue;
+      font-size: 30px;
+}
+.h4{
+    margin-top: -80px;
+      margin-left: 1210px;
+      color: aliceblue;
+      font-size: 30px;
+}
+.col11{
+    margin-top: -20px;
+}
+.col12{
+    margin-top: -350px;
+    margin-left: 1345px;
+}
+.three{
+  background-image: url("https://bornbabies.com/cdn/shop/t/7/assets/popup_img.png");
+  background-size: 110%;
+  padding-bottom: 5%;
+}
+.four{
+    width: 93vw !important;
+    overflow: hidden;
+}
+.row3{
+    width:100% !important;
+    display: flex;
+    column-gap: 3%;
+    padding-left: 6%;
+}
+.h5{
+   text-align: center;
+   font-size: xxx-large;
+   color: rgb(56, 129, 219);
+}
+
+
+
+.newarrivalcard{
+    height: 64vh !important;
+    margin-bottom: 30px;
+}
+.five{
+
+}
+.row4{
+    display: flex;
+    width: 100%;
+    padding-left: 13%;
+}
+.col14{
+  width: 25%;
+}
+.col15{
+     width: 25%;
+}
+.col16{
+     width: 25%;
+}
+.col17{
+     width: 25%;
+}
+.p3{
+    font-weight: bold;
+}
+.row5{
+    display: flex;
+    width: 100%;
+     padding-left: 13%;
+     padding-top: 2%;
+
+}
+.col18{
+    width: 50%;
+}
+.col19{
+    width: 50%;
+}
+.row6{
+    display: flex;
+    width: 100%;
+    
+}
+.col20{
+   width: 50%;
+}
+.col21{
+   width: 50%;
+}
+.row7{
+    display: flex;
+    width: 100;
+}
+.col22{
+   width: 50%;
+}
+.col23{
+   width: 50%;
+}
+.i4{
+    /* clip-path: polygon(100% 0%, 100% 46%, 100% 90%, 50% 75%, 0 89%, 0 0);
+    padding-top: 25%; */
+
+}
+.card-title{
+    font-size: 15px;
+}
